@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://srikrushnap.github.io/profile/sitemap.xml
